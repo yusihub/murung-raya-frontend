@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Informasi & Lowongan Pekerjaan - Murung Raya</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom Style (optional) -->
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero-section {
+      background-image: linear-gradient(rgba(148,148,247,0.6), rgba(46,51,210,0.6)),
+                        url('images/bg_murungraya.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      padding: 6rem 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Header / Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="bi bi-briefcase-fill"></i> SIMPEL - MURA
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="#">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Lowongan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Peta</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Statistik</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Panduan</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center">
+  <div class="container mt-5 pt-5">
+    <h1 class="display-5 fw-bold mb-3">Sistem Informasi Lowongan Pekerjaan Kabupaten Murung Raya</h1>
+    <p class="lead mb-4">
+      Cari dan temukan lowongan pekerjaan di wilayah Kabupaten Murung Raya.<br>
+      Bekerja tanpa harus jauh dari keluarga.
+    </p>
+
+    <!-- Search Form -->
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="bg-light bg-opacity-25 rounded p-3" style="backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
+          <form method="GET" action="#">
+            <div class="row g-2 align-items-center">
+              <div class="col-md-6">
+                <input type="text" class="form-control form-control-lg border-0" placeholder="Cari pekerjaan, perusahaan..." style="background: rgba(255,255,255,0.9);">
+              </div>
+              <div class="col-md-3">
+                <select class="form-select form-select-lg">
+                  <option value="">Semua Kecamatan</option>
+                  <option>Murara Laung</option>
+                  <option>Laung Tuhup</option>
+                  <option>Permata Intan</option>
+                  <option>Tanah Siang</option>
+                  <option>Tanah Siang Selatan</option>
+                  <option>Barito Tuhup Raya</option>
+                  <option>Sumber Barito</option>
+                  <option>Sungai Babuat</option>
+                  <option>Seribu Riam</option>
+                  <option>Uut Murung</option>
+                </select>
+              </div>
+              <div class="col-md-2">
+                <select class="form-select form-select-lg">
+                  <option value="">Semua Sektor</option>
+                  <option>Pertambangan</option>
+                  <option>Perkebunan</option>
+                  <option>Perdagangan</option>
+                  <option>Jasa</option>
+                  <option>Pariwisata</option>
+                </select>
+              </div>
+              <div class="col-md-1">
+                <button type="submit" class="btn btn-primary btn-lg w-100 border-0">
+                  <i class="bi bi-search"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Statistics Info -->
+    <div class="d-flex justify-content-center gap-3 mt-4 flex-wrap">
+      <span class="badge bg-light bg-opacity-25 fs-6 fw-normal py-2 px-3" style="backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
+        <i class="bi bi-briefcase-fill"></i> 18 Lowongan Tersedia
+      </span>
+      <span class="badge bg-light bg-opacity-25 fs-6 fw-normal py-2 px-3" style="backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
+        <i class="bi bi-geo-alt-fill"></i> 10 Kecamatan
+      </span>
+    </div>
+  </div>
+</section>
+<!-- Navigation Pills (Menu Utama) -->
+<section class="py-3 bg-white">
+  <div class="container">
+    <div class="d-flex justify-content-center">
+      <div class="bg-body-secondary rounded-pill p-2">
+        <ul class="nav nav-pills mb-0" style="gap: 8px;">
+          <li class="nav-item"><a class="nav-link active rounded-pill bg-white text-dark" href="#"><i class="bi bi-list-ul me-2"></i>Lowongan</a></li>
+          <li class="nav-item"><a class="nav-link rounded-pill text-dark" href="#"><i class="bi bi-map me-2"></i>Peta</a></li>
+          <li class="nav-item"><a class="nav-link rounded-pill text-dark" href="#"><i class="bi bi-bar-chart-line me-2"></i>Statistik</a></li>
+          <li class="nav-item"><a class="nav-link rounded-pill text-dark" href="#"><i class="bi bi-journal-bookmark me-2"></i>Panduan</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Daftar Lowongan -->
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Lowongan Pekerjaan Terbaru</h2>
+      <p class="text-muted">Temukan pekerjaan sesuai bidang dan lokasi Anda</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Contoh lowongan (1) -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/logo-perusahaan2.jpg" class="card-img-top p-3" alt="Logo Perusahaan">
+          <div class="card-body">
+            <h5 class="card-title">Staff Administrasi</h5>
+            <p class="card-text text-muted mb-1"><i class="bi bi-building me-1"></i> PT Maju Jaya Abadi</p>
+            <p class="card-text text-muted mb-3"><i class="bi bi-geo-alt me-1"></i> Tanah Siang, Murung Raya</p>
+            <p class="card-text small">Membantu kegiatan administrasi kantor dan mengelola dokumen perusahaan.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm mt-2">Detail Lowongan</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh lowongan (2) -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/logo-perusahaan2.jpg" class="card-img-top p-3" alt="Logo Perusahaan">
+          <div class="card-body">
+            <h5 class="card-title">Operator Komputer</h5>
+            <p class="card-text text-muted mb-1"><i class="bi bi-building me-1"></i> CV Digital Nusantara</p>
+            <p class="card-text text-muted mb-3"><i class="bi bi-geo-alt me-1"></i> Murara Laung, Murung Raya</p>
+            <p class="card-text small">Mengoperasikan sistem informasi internal dan melakukan input data rutin.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm mt-2">Detail Lowongan</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh lowongan (3) -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/logo-perusahaan2.jpg" class="card-img-top p-3" alt="Logo Perusahaan">
+          <div class="card-body">
+            <h5 class="card-title">Guru Bahasa Inggris</h5>
+            <p class="card-text text-muted mb-1"><i class="bi bi-building me-1"></i> SMP Negeri 4 Murung Raya</p>
+            <p class="card-text text-muted mb-3"><i class="bi bi-geo-alt me-1"></i> Barito Tuhup Raya</p>
+            <p class="card-text small">Mengajar bahasa Inggris untuk jenjang SMP dengan metode interaktif.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm mt-2">Detail Lowongan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tombol lihat semua -->
+    <div class="text-center mt-5">
+      <a href="#" class="btn btn-primary px-4 py-2">Lihat Semua Lowongan</a>
+    </div>
+  </div>
+</section>
+<!-- Program Pemerintah -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Program Pemerintah Kabupaten Murung Raya</h2>
+    <p class="text-muted mb-5">Program yang mendukung peningkatan lapangan kerja dan keterampilan masyarakat.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-mortarboard-fill fs-1 text-primary mb-3"></i>
+            <h5 class="card-title">Pelatihan Digital Skill</h5>
+            <p class="card-text text-muted">Pelatihan keterampilan digital untuk masyarakat muda di bidang teknologi dan data.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-briefcase-fill fs-1 text-success mb-3"></i>
+            <h5 class="card-title">Program Magang Daerah</h5>
+            <p class="card-text text-muted">Kesempatan magang di perusahaan lokal untuk meningkatkan pengalaman kerja.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-bar-chart-fill fs-1 text-warning mb-3"></i>
+            <h5 class="card-title">Pusat Data dan Statistik</h5>
+            <p class="card-text text-muted">Kumpulan data tenaga kerja yang digunakan untuk mendukung kebijakan daerah.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Statistik Tenaga Kerja -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-4">Dashboard Statistik Tenaga Kerja</h2>
+    <p class="text-muted text-center mb-5">Data jumlah tenaga kerja berdasarkan sektor di Kabupaten Murung Raya.</p>
+
+    <div class="row text-center g-4">
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-4">
+          <i class="bi bi-people-fill fs-1 text-primary mb-3"></i>
+          <h4 class="fw-bold mb-0">1.254</h4>
+          <p class="text-muted">Tenaga Kerja Aktif</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-4">
+          <i class="bi bi-building-check fs-1 text-success mb-3"></i>
+          <h4 class="fw-bold mb-0">86</h4>
+          <p class="text-muted">Perusahaan Terdaftar</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-4">
+          <i class="bi bi-clipboard-data fs-1 text-warning mb-3"></i>
+          <h4 class="fw-bold mb-0">237</h4>
+          <p class="text-muted">Lowongan Dibuka</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm p-4">
+          <i class="bi bi-person-check fs-1 text-danger mb-3"></i>
+          <h4 class="fw-bold mb-0">152</h4>
+          <p class="text-muted">Pekerja Terserap</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-dark text-light py-5 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h5 class="fw-bold mb-3">Tentang Kami</h5>
+        <p class="text-muted small">
+          Platform informasi ketenagakerjaan Kabupaten Murung Raya. Menyediakan data, lowongan, dan layanan untuk masyarakat.
+        </p>
+      </div>
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h5 class="fw-bold mb-3">Navigasi</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-muted text-decoration-none">Beranda</a></li>
+          <li><a href="#" class="text-muted text-decoration-none">Lowongan</a></li>
+          <li><a href="#" class="text-muted text-decoration-none">Panduan</a></li>
+          <li><a href="#" class="text-muted text-decoration-none">Tentang</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="fw-bold mb-3">Kontak</h5>
+        <ul class="list-unstyled small text-muted">
+          <li><i class="bi bi-geo-alt-fill me-2"></i>Jl. Jendral Sudirman No.45, Puruk Cahu</li>
+          <li><i class="bi bi-telephone-fill me-2"></i>(0534) 22178</li>
+          <li><i class="bi bi-envelope-fill me-2"></i>disnaker@mura.go.id</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <div class="text-center small text-muted">
+      &copy; 2025 Dinas Ketenagakerjaan Murung Raya. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Script JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
